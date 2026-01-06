@@ -45,4 +45,5 @@ public class PulseController {
     ) {
         return ResponseEntity.ok(pulseService.getUserPulseHistory(userId));
     }
+
 }

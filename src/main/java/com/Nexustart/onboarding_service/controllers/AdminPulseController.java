@@ -81,4 +81,5 @@ public class AdminPulseController {
 
         return ResponseEntity.ok().build();
     }
+
 }

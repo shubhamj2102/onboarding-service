@@ -27,5 +27,5 @@ public interface PulseRepository extends JpaRepository<PulseResponse, String> {
     // 4. Count emotions to build a Pie Chart on the frontend
     long countByDetectedEmotion(String emotion);
 
-    Arrays findByUserIdAndSubmittedAtAfter(String userId, LocalDateTime sevenDaysAgo);
+    List<PulseResponse> findByUserIdAndSubmittedAtAfter(String userId, LocalDateTime timestamp);
 }
