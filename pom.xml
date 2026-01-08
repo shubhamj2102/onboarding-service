@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.Nexustart</groupId>
-	<artifactId>onboarding-service</artifactId>
+	<artifactId>pulse-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>onboarding-service</name>
+	<name>pulse-service</name>
 	<description>Microservice for managing candidate login, register, pulse engagement, projects or other onboarding stuff</description>
 	<url/>
 	<licenses>
