@@ -12,7 +12,7 @@ import java.io.IOException;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/pulses")
+@RequestMapping("/api/v1/pulse")
 public class PulseController {
 
     @Autowired
